@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+
+# Database
+*.db
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+
+# Docker volumes
+pgdata/
+redisdata/
+meilidata/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
